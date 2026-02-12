@@ -39,11 +39,7 @@ def main():
     args = parser.parse_args()
     try:
         writer = csv.writer(sys.stdout, lineterminator="\n")
-        groups = batches(extract(args.file, args.column), args.batch_size)
-        for index, group in enumerate(groups):
-            if index:
-                writer.writerow([])
-            writer.writerow(group)
+        writer.writerows(batches(extract(args.file, args.column), args.batch_size))
         sys.stdout.flush()
         if args.delete_input:
             args.file.unlink()
