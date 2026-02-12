@@ -1,9 +1,7 @@
 # Security Automation Utilities
 
-## Regional orchestration
+- Regional investigation assignment and jumpbox provisioning
+- IP reputation lookup with environment-based credentials
+- Hostname extraction and investigation note formatting
 
-- `Openjumpbox.py` tracks jumpbox provisioning and batches permission grants.
-- `assign.py` assigns investigations concurrently by region.
-- `domain.py` extracts hostnames from CSV input.
-
-Example inputs are synthetic.
+Run the scripts with synthetic examples or local input.
