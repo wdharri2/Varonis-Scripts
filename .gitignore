@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+config.local.*
+tenant_regions.json
+*.log
+*.csv
+*.xlsx
+*.sqlite*
+__pycache__/
+.venv/
