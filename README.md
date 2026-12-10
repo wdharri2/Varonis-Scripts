@@ -1,6 +1,8 @@
 # Security Automation Utilities
 
-These archived Python tools automate recurring security operations tasks. The original workflows triaged regional investigations, provisioned temporary analyst access, enriched suspicious IP addresses, and formatted investigation artifacts. The original platforms and operational assumptions have changed. This repository is a historical engineering portfolio and carries no Varonis endorsement.
+I built these Python utilities at Varonis to automate recurring security operations tasks. Varonis explicitly granted me permission to share these scripts publicly as part of my professional portfolio.
+
+The tools cover regional investigation triage, temporary analyst access, IP reputation enrichment, and investigation artifact processing. They illustrate bounded concurrency for case assignment, revision-checked updates in Azure DevOps, and checkpointed provisioning that can resume after a partial failure. The repository documents the historical workflows and provides synthetic demonstrations that run locally.
 
 ## Architecture
 

@@ -53,7 +53,7 @@ class PipelineExecutor:
     def __call__(self, action):
         operation, region, payload = action
         if operation == "create_jumpbox":
-            self.client.run_pipeline(self.create_pipeline, {"region": region, **payload})
+            self.client.run_pipeline(self.create_pipeline, {**payload, "region": region})
         elif operation == "grant_permissions":
             self.client.run_pipeline(
                 self.grant_pipeline, {"region": region, "tenant_ids": list(payload)}

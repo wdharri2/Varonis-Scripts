@@ -43,17 +43,19 @@ def main():
     parser.add_argument("addresses", nargs="+")
     parser.add_argument("--timeout", type=float, default=20)
     args = parser.parse_args()
+    addresses = " ".join(args.addresses).replace(",", " ").split()
+    if not addresses:
+        parser.error("provide at least one IP address")
     failed = False
-    for chunk in args.addresses:
-        for address in chunk.replace(",", " ").split():
-            try:
-                result = lookup(address, timeout=args.timeout)
-            except ValueError as error:
-                result = {"error": str(error)}
-            print(json.dumps(result))
-            failed |= "error" in result or any(
-                isinstance(value, dict) and "error" in value for value in result.values()
-            )
+    for address in addresses:
+        try:
+            result = lookup(address, timeout=args.timeout)
+        except ValueError as error:
+            result = {"error": str(error)}
+        print(json.dumps(result))
+        failed |= "error" in result or any(
+            isinstance(value, dict) and "error" in value for value in result.values()
+        )
     return int(failed)
 
 
