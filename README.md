@@ -4,6 +4,10 @@ I built these Python utilities at Varonis to automate recurring security operati
 
 The tools cover regional investigation triage, temporary analyst access, IP reputation enrichment, and investigation artifact processing. They illustrate bounded concurrency for case assignment, revision-checked updates in Azure DevOps, and checkpointed provisioning that can resume after a partial failure. The repository documents the historical workflows and provides synthetic demonstrations that run locally.
 
+## Publication and Usage
+
+This repository is published with explicit permission from Varonis as part of my professional engineering portfolio. This publication grants no additional license for commercial use, modification, or redistribution. Applicable intellectual property rights remain with their respective owners.
+
 ## Architecture
 
 | Component | Workflow |
